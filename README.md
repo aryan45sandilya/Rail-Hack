@@ -124,7 +124,7 @@ Rail-Hack/
 │       └── VerdictBadge.tsx    # Likely/Borderline/Unlikely pill
 ├── Dockerfile                  # Frontend container
 ├── docker-compose.yml          # Full stack local setup
-├── server.ts                   # Express dev server + API fallback
+├── server/server.ts                   # Express dev server + API fallback
 └── vite.config.ts              # Vite + Tailwind + API proxy
 ```
 
@@ -243,3 +243,7 @@ Made with ❤️ for Indian Railways enthusiasts
 [![GitHub forks](https://img.shields.io/github/forks/aryan45sandilya/Rail-Hack?style=social)](https://github.com/aryan45sandilya/Rail-Hack/network/members)
 
 </div>
+
+## File organization
+
+The Node server entry point is `server/server.ts`. The browser application remains in `src/`, and the Python service remains in `backend/`. Existing package commands continue to create the same production entry point.
