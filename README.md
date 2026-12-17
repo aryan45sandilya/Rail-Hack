@@ -247,3 +247,7 @@ Made with ❤️ for Indian Railways enthusiasts
 ## File organization
 
 The Node server entry point is `server/server.ts`. The browser application remains in `src/`, and the Python service remains in `backend/`. Existing package commands continue to create the same production entry point.
+
+## Walkthrough and local checks
+
+The prediction guide explains the training data and fallback behavior behind the demo. See the [code walkthrough](docs/prediction-demo.md) and [local verification guide](docs/prediction-demo-checks.md).
